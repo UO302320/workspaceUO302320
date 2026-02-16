@@ -25,6 +25,7 @@ public class TestDemoJdbc {
 	public void testDemo3Parameters() {
 		DemoJdbc d = new DemoJdbc();
 		d.demo3Parameters();
+		int a = 0;
 	}
 
 	@Test
